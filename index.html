@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Code Scan – Feed</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top / status shape is implied by rounded container -->
+    <header class="app-header">
+      <!-- Replace this with your exported logo image if you’d like -->
+      <!-- Example: <img src="assets/code-scan-logo.svg" alt="Code Scan" class="logo-img" /> -->
+      <div class="logo-text">
+        <span class="logo-main">C&lt;/&gt;de Scan</span>
+        <span class="logo-tagline">NEVER SLIP UP AGAIN.</span>
+      </div>
+    </header>
+
+<main class="app-main">
+
+  <!-- 🟦 SCREEN 0 — WELCOME PAGE -->
+  <section class="screen is-active" id="welcome" data-screen="welcome">
+    <div class="welcome-container">
+      <div class="welcome-logo">
+        <div class="logo-main-welcome">C&lt;/&gt;de Scan</div>
+        <div class="logo-tagline-welcome">NEVER SLIP UP AGAIN.</div>
+      </div>
+
+      <button id="welcome-next" class="welcome-next-btn">Next</button>
+    </div>
+  </section>
+
+  <!-- 🟦 SCREEN 1 — HOME FEED -->
+  <section class="screen" id="home" data-screen="home">
+
+    <article class="feed-card">
+      <header class="card-header">
+        <div class="avatar">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" />
+            <circle cx="16" cy="13" r="4" />
+            <path d="M8 24c1.8-3 4.7-4.5 8-4.5S22.2 21 24 24" />
+          </svg>
+        </div>
+        <div class="user-meta">
+          <div class="username">User1902</div>
+        </div>
+      </header>
+
+      <pre class="code-snippet"><code>Class&lt;?&gt; clazz = ReflectionExample.class;
+System.out.println("Class Name: " + clazz.getName());</code></pre>
+
+      <button class="like-row" type="button">
+        <span class="icon-heart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+                     2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81
+                     14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55
+                     11.54L12 21.35z" />
+          </svg>
+        </span>
+        <span class="like-count">12</span>
+      </button>
+    </article>
+
+    <article class="feed-card">
+      <header class="card-header">
+        <div class="avatar">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" />
+            <circle cx="16" cy="13" r="4" />
+            <path d="M8 24c1.8-3 4.5-4.5 8-4.5s6.2 1.5 8 4.5" />
+          </svg>
+        </div>
+        <div class="user-meta">
+          <div class="username">User2025</div>
+        </div>
+      </header>
+
+      <pre class="code-snippet"><code>static void Main(string[] args)
+{
+    Console.WriteLine("Hello, World!");
+}</code></pre>
+
+      <button class="like-row" type="button">
+        <span class="icon-heart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+                     2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81
+                     14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55
+                     11.54L12 21.35z" />
+          </svg>
+        </span>
+        <span class="like-count">15</span>
+      </button>
+    </article>
+
+    <article class="feed-card">
+      <header class="card-header">
+        <div class="avatar">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" />
+            <circle cx="16" cy="13" r="4" />
+            <path d="M8 24c1.8-3 4.5-4.5 8-4.5s6.2 1.5 8 4.5" />
+          </svg>
+        </div>
+        <div class="user-meta">
+          <div class="username">BlahUser</div>
+        </div>
+      </header>
+
+      <pre class="code-snippet"><code>let a = [1, 2, [3, 4], [5, 7]];
+let flat = a.flat(Infinity);
+console.log(flat);</code></pre>
+
+      <button class="like-row" type="button">
+        <span class="icon-heart">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5
+                     2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81
+                     14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55
+                     11.54L12 21.35z" />
+          </svg>
+        </span>
+        <span class="like-count">19</span>
+      </button>
+    </article>
+
+    <article class="feed-card">
+      <header class="card-header">
+        <div class="avatar">
+          <svg viewBox="0 0 32 32" aria-hidden="true">
+            <circle cx="16" cy="16" r="15" />
+            <circle cx="16" cy="13" r="4" />
+            <path d="M8 24c1.8-3 4.5-4.5 8-4.5s6.2 1.5 8 4.5" />
+          </svg>
+        </div>
+        <div class="user-meta">
+          <div class="username">Account12</div>
+        </div>
+
+        <button class="approve-btn" type="button">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="4" ry="4" />
+            <path d="M7 13l3 3 7-7" />
+          </svg>
+        </button>
+      </header>
+
+      <pre class="code-snippet"><code>let a = [1, 2, [3, 4], [5, 7]];</code></pre>
+    </article>
+
+  </section>
+
+<section class="screen" id="ai" data-screen="ai">
+
+  <div class="ai-screen">
+
+<!-- Search bar row -->
+<div class="ai-search-row">
+
+  <!-- Hamburger menu button -->
+  <button class="ai-menu-btn">
+    <svg viewBox="0 0 24 24">
+      <line x1="4" y1="7" x2="20" y2="7" stroke-width="2"/>
+      <line x1="4" y1="12" x2="20" y2="12" stroke-width="2"/>
+      <line x1="4" y1="17" x2="20" y2="17" stroke-width="2"/>
+    </svg>
+  </button>
+
+  <!-- Search input -->
+  <input type="text" class="ai-search-input" placeholder="Search for language..." />
+
+  <!-- Add button -->
+  <button class="ai-add-btn">
+    <svg viewBox="0 0 24 24">
+      <line x1="12" y1="5" x2="12" y2="19" stroke-width="2" />
+      <line x1="5" y1="12" x2="19" y2="12" stroke-width="2" />
+    </svg>
+  </button>
+
+  <!-- Dropdown settings panel -->
+  <div class="ai-dropdown hidden">
+
+    <div class="ai-dropdown-top">
+      <span class="ai-dropdown-title">Settings</span>
+      <button class="ai-dropdown-close">✕</button>
+    </div>
+
+    <div class="ai-setting-row">
+      <span>Enable code privacy</span>
+      <div class="ai-switch"></div>
+    </div>
+
+    <div class="ai-setting-row">
+      <span>Auto-adjust parameters</span>
+      <div class="ai-switch"></div>
+    </div>
+
+    <div class="ai-setting-row">
+      <span>Enable error highlighting</span>
+      <div class="ai-switch"></div>
+    </div>
+
+    <div class="ai-setting-row">
+      <span>Enable autocorrect</span>
+      <div class="ai-switch"></div>
+    </div>
+
+  </div> <!-- End dropdown -->
+
+</div> <!-- ✔ END OF ai-search-row (missing before) -->
+
+<!-- UPLOAD POPUP (hidden by default) -->
+<div class="upload-popup hidden">
+
+  <div class="upload-box">
+    <button class="upload-close">✕</button>
+
+    <div class="upload-icon">
+      <svg viewBox="0 0 24 24">
+        <path d="M12 16v-8m0 0l-3 3m3-3l3 3" stroke-width="2" fill="none" stroke="currentColor"/>
+        <rect x="4" y="4" width="16" height="16" rx="4" ry="4" stroke-width="2" fill="none" stroke="currentColor"/>
+      </svg>
+    </div>
+
+    <p class="upload-text">Choose a file or drag & drop it here</p>
+    <p class="upload-subtext">.c, .cpp, .cs, .jar, etc. up to 1GB</p>
+
+    <button class="upload-btn">Upload File</button>
+  </div>
+
+</div>
+
+
+    <!-- Language list -->
+    <ul class="ai-lang-list">
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+        <span>Python</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+        <span>Java</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+        <span>Javascript</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
+        <span>C</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
+        <span>C++</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
+        <span>C#</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+        <span>HTML</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" />
+        <span>Swift</span>
+        <div class="ai-check"></div>
+      </li>
+
+      <li>
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" />
+        <span>Kotlin</span>
+        <div class="ai-check"></div>
+      </li>
+
+<button class="start-uploading-btn">Start Uploading</button>
+
+    </ul>
+  </div>
+
+</section>
+
+<!-- UPLOAD CODE SCREEN -->
+<section class="screen" id="upload" data-screen="upload">
+
+  <div class="upload-code-screen">
+
+    <h2 class="upload-title">Upload code to fix</h2>
+
+    <div class="upload-input-box">
+      <span class="upload-code-icon"></span>
+      <textarea class="upload-textarea" placeholder="Enter code..."></textarea>
+      <button class="upload-photo-btn">
+        📷
+      </button>
+    </div>
+
+    <button class="upload-submit-btn">Submit</button>
+
+  </div>
+
+</section>
+
+
+
+    </main>
+
+    <nav class="bottom-nav" aria-label="Primary navigation">
+      <button class="nav-item" type="button" data-target="home">
+        <span class="nav-pill">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <!-- Black circle -->
+    <circle cx="12" cy="12" r="10" fill="black"/>
+    <!-- White star -->
+    <path d="M12 6.5l1.76 3.57 3.94.57-2.85 2.77.67 3.9L12 15.8l-3.52 1.86.67-3.9-2.85-2.77
+             3.94-.57L12 6.5z" fill="white"/>
+  </svg>
+</span>
+
+        <span class="nav-label">Home</span>
+      </button>
+
+      <button class="nav-item" type="button" data-target="ai">
+        <span class="nav-icon-circle">
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <!-- White circle with black outline -->
+    <circle cx="12" cy="12" r="10" fill="white" stroke="black" stroke-width="2"/>
+    <!-- Black star -->
+    <path d="M12 6.5l1.76 3.57 3.94.57-2.85 2.77.67 3.9L12 15.8l-3.52 1.86.67-3.9-2.85-2.77
+             3.94-.57L12 6.5z" fill="black"/>
+  </svg>
+</span>
+
+        <span class="nav-label">AI</span>
+      </button>
+
+      <button class="nav-item" type="button" data-target="account">
+        <span class="nav-label">Account</span>
+      </button>
+    </nav>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
